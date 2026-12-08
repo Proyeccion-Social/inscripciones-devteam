@@ -4,6 +4,7 @@ Formulario de inscripción para el **DevTeam** de la **Universidad Distrital Fra
 
 El formulario está disponible únicamente hasta el **8 de agosto de 2026 a las 23:59 (UTC-5)**.
 
+URL: https://inscripciones.proysocial.org/
 ---
 
 ## Stack
